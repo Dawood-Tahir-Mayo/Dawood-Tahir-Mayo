@@ -25,6 +25,6 @@ My work focuses on creating eco-friendly and cost-effective engineering solution
 - 💼 LinkedIn: [linkedin.com/in/Dawood-Tahir-Mayo](https://www.linkedin.com/in/Dawood-Tahir-Mayo)  
 - 🖥️ GitHub: [github.com/Dawood-Tahir-Mayo](https://github.com/Dawood-Tahir-Mayo)  
 - 🔗 ORCID: [0009-0008-7872-0557](https://orcid.org/0009-0008-7872-0557)  
-
+- 🌐 Portfolio: [dawood-portfolio01.netlify.app](https://dawood-portfolio01.netlify.app)
 
 ✨ *Thanks for visiting my profile! Feel free to check out my repositories and research.*
